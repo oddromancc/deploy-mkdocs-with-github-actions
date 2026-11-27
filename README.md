@@ -13,8 +13,14 @@ This is useful, because of the following:
 
 ## Instructions
 
-Do the following to deploy your mkdocs repo to Pages using GitHub Actions:
+Let's assume you're working in a virtual environment.
 
+Create/update `requirements.txt` by running this command in the terminal:
+```
+pip freeze > requirements.txt
+```
+
+Then the following to deploy your mkdocs repo to Pages using GitHub Actions:
 - Turn on Pages for your repo
 - Turn on GitHub Actions for Pages
 - Create a new workflow
