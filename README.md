@@ -3,13 +3,7 @@ The .yml file to deploy an mkdocs site to Pages with Actions
 
 ## Why
 
-This is useful, because of the following:
-
-- can have multiple repos like this
-- can have any repo name
-- can publish from main branch which means the following:
-    - can edit `.md` files from Github itself
-    - can update your docs with one commit
+I choose to do this because it's simple.
 
 ## Instructions
 
