@@ -5,7 +5,7 @@
 
 I assume you're using a virtual environment.
 
-Create/update `requirements.txt` with this:
+Create/update `requirements.txt` with this terminal command:
 ```
 pip freeze > requirements.txt
 ```
